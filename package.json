@@ -1,0 +1,20 @@
+{
+  "name": "tender-radar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated EU/Spain Public Tender Qualification & Proof-First Outreach Engine (CPV 33 Medical & Lab Equipment)",
+  "scripts": {
+    "probe": "node src/probe-apis.mjs",
+    "ingest": "node src/cli.mjs ingest",
+    "profile": "node src/cli.mjs profile",
+    "match": "node src/cli.mjs match",
+    "export": "node src/cli.mjs export",
+    "run-all": "node src/cli.mjs run-all",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "fast-xml-parser": "^5.0.0"
+  }
+}
